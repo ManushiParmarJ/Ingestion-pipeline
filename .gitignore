@@ -1,0 +1,7 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.log
+chat_log.txt/
+local.settings.json

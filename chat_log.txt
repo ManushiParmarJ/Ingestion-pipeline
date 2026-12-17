@@ -1,0 +1,169 @@
+[2026-07-21 11:26:55] Chat session started
+Chat started. Type 'exit' to end the conversation.
+
+You: [2026-07-21 11:27:22] User: Explain the complete data flow when a PR is created for a CAPEX item using Material Type ZEQP. Which master data objects are involved? explain in points
+
+Assistant is retrieving relevant information...
+[2026-07-21 11:27:22] Retrieving context for: Explain the complete data flow when a PR is created for a CAPEX item using Material Type ZEQP. Which master data objects are involved? explain in points
+[2026-07-21 11:27:31] Assistant: 
+
+Assistant: 
+
+You: [2026-07-21 11:27:56] User: Explain the complete data flow when a PR is created for a CAPEX item using Material Type ZEQP. Which master data objects are involved?
+
+Assistant is retrieving relevant information...
+[2026-07-21 11:27:56] Retrieving context for: Explain the complete data flow when a PR is created for a CAPEX item using Material Type ZEQP. Which master data objects are involved?
+[2026-07-21 11:28:05] Assistant: 
+
+Assistant: 
+
+You: Traceback (most recent call last):
+  File "C:\Users\ManushiParmar\Desktop\RAG\rag.py", line 228, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ManushiParmar\Desktop\RAG\rag.py", line 184, in main
+    question = input("You: ").strip()
+               ~~~~~^^^^^^^^^
+KeyboardInterrupt
+[2026-07-21 11:28:56] Chat session started
+Chat started. Type 'exit' to end the conversation.
+
+You: [2026-07-21 11:29:17] User: Why is Valuation Type mandatory for local CAPEX items, and what accounting impact does it have? explain in points
+
+Assistant is retrieving relevant information...
+[2026-07-21 11:29:17] Retrieving context for: Why is Valuation Type mandatory for local CAPEX items, and what accounting impact does it have? explain in points
+[2026-07-21 11:29:24] Assistant: From the retrieved documents: the PR creation guide only states that Valuation Type must be entered and that for local CAPEX items you should select "EQ_IND". It does not explain why this is mandatory or what accounting impact it has.
+
+I don’t have enough information in the provided context to explain the reason or the accounting impact. If you’d like, I can give a general SAP explanation of how valuation types typically affect asset vs. inventory posting and valuation—shall I do that?
+
+Assistant: From the retrieved documents: the PR creation guide only states that Valuation Type must be entered and that for local CAPEX items you should select "EQ_IND". It does not explain why this is mandatory or what accounting impact it has.
+
+I don’t have enough information in the provided context to explain the reason or the accounting impact. If you’d like, I can give a general SAP explanation of how valuation types typically affect asset vs. inventory posting and valuation—shall I do that?
+
+You: Traceback (most recent call last):
+  File "C:\Users\ManushiParmar\Desktop\RAG\rag.py", line 228, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ManushiParmar\Desktop\RAG\rag.py", line 184, in main
+    question = input("You: ").strip()
+               ~~~~~^^^^^^^^^
+KeyboardInterrupt
+usage: rag.py [-h] [--mode {chat,ingest}] [--container CONTAINER]
+              [--file FILE]
+
+Azure AI Search ingestion and chat pipeline
+
+options:
+  -h, --help            show this help message and exit
+  --mode {chat,ingest}
+  --container CONTAINER
+                        Blob container name for ingestion
+  --file FILE           Local file name or path to upload for ingestion
+[2026-07-21 14:53:06] Chat session started
+Chat started. Type 'exit' to end the conversation.
+
+You: [2026-07-21 14:53:50] User: exit
+[2026-07-21 14:53:50] User ended the chat
+Assistant: Goodbye!
+Uploading 'AI_Unit-10.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:04:33] Error: Session.request() got an unexpected keyword argument 'exist_ok'
+An error occurred: Session.request() got an unexpected keyword argument 'exist_ok'
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:05:41] Error: Session.request() got an unexpected keyword argument 'exist_ok'
+An error occurred: Session.request() got an unexpected keyword argument 'exist_ok'
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:06:04] Error: Session.request() got an unexpected keyword argument 'exist_ok'
+An error occurred: Session.request() got an unexpected keyword argument 'exist_ok'
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:06:36] Error: Error code: 400 - {'error': {'message': "Invalid 'input[0]': maximum input length is 8192 tokens.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+An error occurred: Error code: 400 - {'error': {'message': "Invalid 'input[0]': maximum input length is 8192 tokens.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:08:06] Error: (InvalidName) The request is invalid. Details: actions : 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Code: InvalidName
+Message: The request is invalid. Details: actions : 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Exception Details:	(InvalidDocumentKey) 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions
+	Code: InvalidDocumentKey
+	Message: 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions	(InvalidDocumentKey) 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.	(InvalidDocumentKey) 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.	(InvalidDocumentKey) 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.	(InvalidDocumentKey) 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+An error occurred: (InvalidName) The request is invalid. Details: actions : 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Code: InvalidName
+Message: The request is invalid. Details: actions : 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Exception Details:	(InvalidDocumentKey) 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions
+	Code: InvalidDocumentKey
+	Message: 0: Invalid document key: 'sample.pdf-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions	(InvalidDocumentKey) 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 1: Invalid document key: 'sample.pdf-1'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.	(InvalidDocumentKey) 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 2: Invalid document key: 'sample.pdf-2'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.	(InvalidDocumentKey) 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 3: Invalid document key: 'sample.pdf-3'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.	(InvalidDocumentKey) 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+	Code: InvalidDocumentKey
+	Message: 4: Invalid document key: 'sample.pdf-4'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+Chunking completed: 5 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:13:06] Error: Session.request() got an unexpected keyword argument 'exist_ok'
+An error occurred: Session.request() got an unexpected keyword argument 'exist_ok'
+Uploading 'sample.pdf' to blob container 'scriptdata'...
+[2026-07-21 15:16:16] Error: Error code: 400 - {'error': {'message': "Invalid 'input[0]': maximum input length is 8192 tokens.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+An error occurred: Error code: 400 - {'error': {'message': "Invalid 'input[0]': maximum input length is 8192 tokens.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+Uploading 'stitch.txt' to blob container 'scriptdata'...
+[2026-07-21 15:20:24] Error: Session.request() got an unexpected keyword argument 'exist_ok'
+An error occurred: Session.request() got an unexpected keyword argument 'exist_ok'
+Uploading 'stitch.txt' to blob container 'scriptdata'...
+[2026-07-21 15:21:56] Error: () An index with the name 'rag-index-20260721150827-20260721152150' in service 'manushisearchdev' could not be created. Index quota has been exceeded for this service. You must either delete unused indexes first, add a delay between index creation requests, or upgrade the service for higher limits. Maximum number of indexes allowed: 3
+Code: 
+Message: An index with the name 'rag-index-20260721150827-20260721152150' in service 'manushisearchdev' could not be created. Index quota has been exceeded for this service. You must either delete unused indexes first, add a delay between index creation requests, or upgrade the service for higher limits. Maximum number of indexes allowed: 3
+An error occurred: () An index with the name 'rag-index-20260721150827-20260721152150' in service 'manushisearchdev' could not be created. Index quota has been exceeded for this service. You must either delete unused indexes first, add a delay between index creation requests, or upgrade the service for higher limits. Maximum number of indexes allowed: 3
+Code: 
+Message: An index with the name 'rag-index-20260721150827-20260721152150' in service 'manushisearchdev' could not be created. Index quota has been exceeded for this service. You must either delete unused indexes first, add a delay between index creation requests, or upgrade the service for higher limits. Maximum number of indexes allowed: 3
+Uploading 'stitch.txt' to blob container 'scriptdata'...
+[2026-07-21 15:25:03] Error: (InvalidName) The request is invalid. Details: actions : 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Code: InvalidName
+Message: The request is invalid. Details: actions : 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Exception Details:	(InvalidDocumentKey) 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions
+	Code: InvalidDocumentKey
+	Message: 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions
+An error occurred: (InvalidName) The request is invalid. Details: actions : 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Code: InvalidName
+Message: The request is invalid. Details: actions : 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check.
+Exception Details:	(InvalidDocumentKey) 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions
+	Code: InvalidDocumentKey
+	Message: 0: Invalid document key: 'stitch.txt-0'. Keys can only contain letters, digits, underscore (_), dash (-), or equal sign (=). If the keys in your source data contain other characters, we recommend encoding them with a URL-safe version of Base64 before uploading them to your index. If that is not an option, you can add the 'allowUnsafeKeys' query string parameter to disable this check. Parameters: actions
+Uploading 'stitch.txt' to blob container 'scriptdata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'stitch.txt' to blob container 'scriptdata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'damn.txt' to blob container 'scriptdata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'damn.txt' to blob container 'scriptdata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'damn.txt' to blob container 'scriptdata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'damn.txt' to blob container 'scriptdata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
+Uploading 'damn.txt' to blob container 'querydata'...
+Chunking completed: 1 chunks generated.
+Indexed into Azure AI Search index 'rag-index-20260721150827'.
+Process finished.
